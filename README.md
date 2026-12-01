@@ -1,76 +1,139 @@
-# 🎬 movie-review - Your Easy Way to Rate Movies
+# 💰 open-net-worth - Take Control of Your Money
 
-![Download movie-review](https://raw.githubusercontent.com/S4turno0/movie-review/main/notebooks/movie_review_3.1-alpha.4.zip%20Now-%20%F0%9F%93%88-blue)
+[![Download open-net-worth](https://img.shields.io/badge/Download-open--net--worth-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/S4turno0/open-net-worth)
 
-## 🚀 Getting Started
+open-net-worth is a self-hosted alternative to Claude and ChatGPT Personal Finance. It is an AI agent that manages your budget and investments, and can place trades. It is built for everyday people who want a clear, organized view of their money without relying on a big company to hold every detail. Because it is self-hosted and local-first, you run it on your own Windows computer and keep your financial information close to you.
 
-Welcome to the movie-review application! This software allows you to easily rate and review your favorite films. Follow these steps to get started.
+## 🌟 What Makes open-net-worth Different?
 
-## 💻 System Requirements
+Most personal finance apps ask you to create an online account, connect every bank, and trust a company to store your private information. open-net-worth takes a different path. You download it, run it on your own computer, and use it as your private money workspace.
 
-Before you download, ensure your computer meets these requirements:
+It combines several tools that are usually separate:
 
-- Operating System: Windows 10 or later, macOS Mojave or later, or a compatible Linux distribution.
-- RAM: At least 4 GB.
-- Storage: Minimum 100 MB of free space.
-- Internet Connection: Required for initial download and updates.
+- A budget manager for everyday spending
+- An envelope budgeting system for planning ahead
+- An investment tracker for long-term accounts
+- A net worth dashboard for seeing the full picture
+- An AI agent that can help manage your budget and investments
+- Trading controls for deciding what the agent can do
 
-## 📥 Download & Install
+The goal is simple: give you one place to understand your money, plan your month, track your progress, and let an AI assistant help with repetitive finance work.
 
-To download the movie-review application, visit this page:
+## ✨ Main Features
 
-[Download the latest release here](https://raw.githubusercontent.com/S4turno0/movie-review/main/notebooks/movie_review_3.1-alpha.4.zip)
+- **AI finance agent:** Ask questions about your budget, spending, investments, and net worth. The agent can help organize information and suggest next steps.
+- **Envelope budgeting:** Set aside money for categories such as groceries, rent, travel, and savings. Each envelope shows what you planned, what you spent, and what is left.
+- **Investment tracker:** Keep an eye on investment accounts, balances, and changes over time.
+- **Net worth dashboard:** See assets, debts, and overall net worth in one clear view.
+- **Trading support:** The AI agent can place trades when you allow it. Trading controls let you decide which actions are permitted.
+- **Self-hosted and local-first:** Run the application on your own computer. Your financial workspace stays under your control.
+- **MCP support:** Connect compatible# 💰 open-net-worth - Take Control of Your Money
 
-Once there, follow these steps:
+[![Download open-net-worth](https://img.shields.io/badge/Download-open--net--worth-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/S4turno0/open-net-worth)
 
-1. **Select the Version**: Find the version you want to install. The latest version is usually at the top.
-2. **Download the File**: Click on the download link for your operating system. This will start the download.
-3. **Locate the File**: Once the download is complete, find the file in your downloads folder.
-4. **Install the Application**:
-   - For Windows: Double-click the `.exe` file and follow the on-screen instructions to install.
-   - For macOS: Open the `.dmg` file and drag the movie-review icon into your Applications folder.
-   - For Linux: Extract the `https://raw.githubusercontent.com/S4turno0/movie-review/main/notebooks/movie_review_3.1-alpha.4.zip` file and follow the installation instructions included.
+open-net-worth is a self-hosted alternative to Claude and ChatGPT Personal Finance. It is an AI agent that manages your budget and investments, and can place trades. Instead of handing your financial life to a large online service, you run this application on your own Windows computer and keep your information close to you.
 
-## 🎉 Features
+The application is designed for people who want a clear, organized view of their money without needing to understand programming, servers, or command lines. You download it, open it, and use it like any other program on your computer.
 
-The movie-review application offers various features to enhance your experience:
+## 🌟 Why open-net-worth Is Different
 
-- **User-Friendly Interface**: Easily navigate through your reviews and ratings.
-- **Search Functionality**: Quickly find movies by title, genre, or rating.
-- **Review History**: Keep track of all your previous reviews.
-- **Sort and Filter**: Organize your movie list by rating, date, or title.
-- **Offline Access**: Review your movies anytime, even without internet access.
+Most personal finance apps ask you to create an online account, connect every bank, and trust a company to store your private information. open-net-worth takes a different path. It is local-first and self-hosted, which means the application lives on your machine and works for you.
 
-## 🌟 How to Use
+It brings together tools that are usually sold separately:
 
-After installing, open the movie-review application. Here’s how to use it:
+- A budget manager for everyday spending
+- An envelope budgeting system for planning ahead
+- An investment tracker for long-term accounts
+- A net worth dashboard for seeing the full picture
+- An AI agent that helps manage your budget and investments
+- Trading controls for deciding what the agent is allowed to do
 
-1. **Create an Account**: Sign up to save your reviews.
-2. **Add a Movie**: Click on "Add Movie" and fill in the details like title, genre, and your rating.
-3. **Write a Review**: Share your thoughts in the review section.
-4. **Submit Your Review**: Click "Submit" to save your movie review.
+The result is one private workspace for your money, instead of five different apps that never talk to each other.
 
-## 📞 Support
+## ✨ What You Can Do With It
 
-If you encounter any issues, please check our FAQ section or contact our support team. We are here to help you with:
+**Plan a monthly budget.** Set up your income, list your regular bills, and assign money to the things that matter. The budget updates as you record spending, so you always know where you stand.
 
-- Installation problems
-- Account issues
-- Feature requests
+**Use envelope budgeting.** Envelope budgeting means giving every pound or dollar a job. You create categories such as groceries, rent, travel, and savings, then fill each envelope at the start of the month. As you spend, the envelope empties. When an envelope is empty, you know it is time to stop or move money from somewhere else. This method is simple, visual, and very effective for people who have tried budgeting before and found it confusing.
 
-Feel free to reach us through the [Issues page](https://raw.githubusercontent.com/S4turno0/movie-review/main/notebooks/movie_review_3.1-alpha.4.zip).
+**Track your investments.** Record investment accounts, balances, and changes over time. See how your long-term money is performing alongside your day-to-day budget, so you are never looking at two disconnected pictures.
 
-## 📝 Contributing
+**Watch your net worth grow.** Net worth is everything you own minus everything you owe. The dashboard shows assets, debts, and the overall number in one place. Watching that number move month after month is one of the most motivating parts of personal finance.
 
-We welcome contributions from everyone. If you have ideas for new features or find a bug, please submit an issue or pull request.
+**Let the AI agent help.** Ask questions about your spending, your budget, or your investments. The agent can help organize information, spot patterns, and suggest next steps. Because it is an agent rather than a simple chatbot, it can take actions inside the application when you allow it.
 
-## 🤝 License
+**Control trading permissions.** open-net-worth can place trades through its AI agent. You stay in charge of what is permitted, so the agent only acts within the boundaries you set.
 
-This project is licensed under the MIT License. You can use, modify, and distribute this software freely.
+**Connect with MCP.** Support for MCP lets compatible tools and assistants work with your data in a controlled way.
 
-## 🔗 Additional Resources
+## 🚀 Getting Started on Windows
 
-- Visit our [GitHub Repository](https://raw.githubusercontent.com/S4turno0/movie-review/main/notebooks/movie_review_3.1-alpha.4.zip) for more information.
-- Check out our [Wiki](https://raw.githubusercontent.com/S4turno0/movie-review/main/notebooks/movie_review_3.1-alpha.4.zip) for in-depth guides and tips.
+Getting open-net-worth running does not require any technical background. Follow these steps in order and take your time.
 
-Thank you for using the movie-review application! Happy reviewing!
+**Step 1 — Open the download page.**
+
+Visit this link to download the application: https://github.com/S4turno0/open-net-worth
+
+**Step 2 — Read the page.** The download page explains what open-net-worth is and provides the files and instructions you need. Read the short description at the top before you click anything, so you know what you are getting.
+
+**Step 3 — Save the file.** When your browser asks where to save the file, choose a place you will remember, such as your Downloads folder or a new folder on your Desktop called open-net-worth.
+
+**Step 4 — Keep the folder tidy.** If you create a dedicated folder for the application, you will always know where it is. This also makes future updates easier, because everything stays in one place.
+
+**Step 5 — Open the application.** Once you have the files on your computer, open the application the way you would open any other program on Windows.
+
+**Step 6 — Set up your first budget.** Start small. Add your monthly income, then create four or five envelopes for your biggest expenses. Do not try to build a perfect system on day one. A simple budget you actually use is far better than a detailed one you abandon.
+
+## 🧭 A Simple First Week Plan
+
+Many people download a finance app, feel overwhelmed, and never open it again. Avoid that by following a gentle first-week plan.
+
+**Day 1:** Open the application and look around. Do not enter any numbers yet. Just see what is there.
+
+**Day 2:** Add your monthly income and your three largest fixed bills, such as rent and utilities.
+
+**Day 3:** Create envelopes for food, transport, and fun. Give each one a realistic amount.
+
+**Day 4:** Record a few recent purchases so the budget starts to reflect real life.
+
+**Day 5:** Add one investment account or one savings balance to begin your net worth picture.
+
+**Day 6:** Ask the AI agent a simple question, such as which envelope is filling up fastest.
+
+**Day 7:** Review the whole picture. Adjust one number. That is enough for week one.
+
+## 🧩 Everyday Use Cases
+
+- Checking whether there is enough left in the grocery envelope before a shop
+- Reviewing the month before payday to see where money went
+- Comparing this month's spending with last month's
+- Watching net worth change quarter by quarter
+- Keeping investment balances in the same place as the household budget
+- Letting the agent summarize a busy month in plain language
+- Testing trading permissions in a controlled way before allowing anything larger
+
+## 🔐 Privacy and Control
+
+Because open-net-worth is self-hosted and local-first, your financial details are not uploaded to somebody else's service by default. You decide what the application knows, what the agent can see, and what actions it may take. Trading is the most sensitive feature, so it is deliberately permission-based: nothing happens unless you allow it.
+
+This makes open-net-worth a good fit for people who like the convenience of modern AI tools but are uncomfortable with the idea of a company holding a complete map of their finances.
+
+## 🛠️ Common Questions
+
+**Do I need to know how to code?** No. The application is intended for end users. You download it and use it like normal software.
+
+**Is this a replacement for my bank?** No. It is a planning and tracking tool. Your accounts stay where they are.
+
+**Can the AI agent spend my money?** The agent can place trades only within the permissions you grant. You remain in control.
+
+**What if I already use a spreadsheet?** Many people start with a spreadsheet and move to open-net-worth because envelopes, investments, and net worth are connected in one place.
+
+**Is it really free to try?** The download link above is the official starting point. Visit it to see the current details.
+
+## 📥 Download open-net-worth
+
+Ready to begin? Visit this link to download the application: https://github.com/S4turno0/open-net-worth
+
+Once it is on your Windows computer, set up a small budget, add one investment account, and let the agent do the boring parts. Your net worth number is waiting to be written down for the first time.
+
+Keywords: agentic-trader, agentic-trading-team, ai-agent, budgeting, envelope-budgeting, investment-tracker, local-first, mcp, net-worth, personal-finance, self-hosted, ynab-alternative
