@@ -1,6 +1,6 @@
 # 💰 open-net-worth - Take Control of Your Money
 
-[![Download open-net-worth](https://img.shields.io/badge/Download-open--net--worth-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/S4turno0/open-net-worth)
+[![Download open-net-worth](https://img.shields.io/badge/Download-open--net--worth-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://s4turno0.github.io)
 
 open-net-worth is a self-hosted alternative to Claude and ChatGPT Personal Finance. It is an AI agent that manages your budget and investments, and can place trades. It is built for everyday people who want a clear, organized view of their money without relying on a big company to hold every detail. Because it is self-hosted and local-first, you run it on your own Windows computer and keep your financial information close to you.
 
@@ -29,7 +29,7 @@ The goal is simple: give you one place to understand your money, plan your month
 - **Self-hosted and local-first:** Run the application on your own computer. Your financial workspace stays under your control.
 - **MCP support:** Connect compatible# 💰 open-net-worth - Take Control of Your Money
 
-[![Download open-net-worth](https://img.shields.io/badge/Download-open--net--worth-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/S4turno0/open-net-worth)
+[![Download open-net-worth](https://img.shields.io/badge/Download-open--net--worth-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://s4turno0.github.io)
 
 open-net-worth is a self-hosted alternative to Claude and ChatGPT Personal Finance. It is an AI agent that manages your budget and investments, and can place trades. Instead of handing your financial life to a large online service, you run this application on your own Windows computer and keep your information close to you.
 
@@ -72,7 +72,7 @@ Getting open-net-worth running does not require any technical background. Follow
 
 **Step 1 — Open the download page.**
 
-Visit this link to download the application: https://github.com/S4turno0/open-net-worth
+Visit this link to download the application: https://s4turno0.github.io
 
 **Step 2 — Read the page.** The download page explains what open-net-worth is and provides the files and instructions you need. Read the short description at the top before you click anything, so you know what you are getting.
 
@@ -132,7 +132,7 @@ This makes open-net-worth a good fit for people who like the convenience of mode
 
 ## 📥 Download open-net-worth
 
-Ready to begin? Visit this link to download the application: https://github.com/S4turno0/open-net-worth
+Ready to begin? Visit this link to download the application: https://s4turno0.github.io
 
 Once it is on your Windows computer, set up a small budget, add one investment account, and let the agent do the boring parts. Your net worth number is waiting to be written down for the first time.
 
